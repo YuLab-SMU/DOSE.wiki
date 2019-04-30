@@ -16,6 +16,6 @@ d = read.csv(your_csv_file)
 geneList = d[,2]
 ## feature 2: named vector
 names(geneList) = as.character(d[,1])
-## feature 3: decreasing order
+## feature 3: decreasing orde
 geneList = sort(geneList, decreasing = TRUE)
 ```
