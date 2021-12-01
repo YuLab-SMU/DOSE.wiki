@@ -12,4 +12,4 @@ to store related information in `info`, which is a `list` of two `data.frame`s: 
 
 User can then export the `info` to two `csv` files and import them into Cytoscape to play with.
 
-
+**NOTE: The `enrichMap()` was removed from the `enrichplot` package. If you want to use it, you need to install [doseplot](https://github.com/GuangchuangYu/doseplot)**
