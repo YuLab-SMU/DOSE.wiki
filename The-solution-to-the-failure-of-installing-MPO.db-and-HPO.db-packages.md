@@ -17,4 +17,6 @@ This step will connect to the Internet to download the annotation data. If the I
 #### error: Invalid Cache: sqlite file Hub has not been added to cache Run again with 'localHub=FALSE'
 See [this](https://github.com/Bioconductor/AnnotationHub/issues/17) and [this](https://github.com/Bioconductor/AnnotationHub/issues/20).
 
+For more errors, see the [troubleshooting of AnnotationHub](https://www.bioconductor.org/packages/release/bioc/vignettes/AnnotationHub/inst/doc/TroubleshootingTheCache.html).
+
 In addition, we provide a [local version](https://github.com/huerqiang/HPO.db_MPO.db), which can be installed directly after downloading to avoid the above problems.
